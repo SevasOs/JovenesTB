@@ -1,0 +1,1 @@
+Pon aquí el logo (logo.png) y actívalo en src/theme/config.js con LOGO = '/logo.png'
